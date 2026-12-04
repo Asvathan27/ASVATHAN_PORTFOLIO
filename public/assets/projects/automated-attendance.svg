@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Automated Attendance System cover illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060b16" />
+      <stop offset="100%" stop-color="#0f1b33" />
+    </linearGradient>
+    <radialGradient id="glow" cx="38%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#3b82f6" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#060b16" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)" />
+  <rect width="800" height="500" fill="url(#grid)" />
+  <rect width="800" height="500" fill="url(#glow)" />
+
+  <!-- Scanner Frame -->
+  <rect x="76" y="76" width="300" height="348" rx="20" fill="#0b1221" fill-opacity="0.88" stroke="#3b82f6" stroke-opacity="0.35" stroke-width="1.5" />
+
+  <!-- Corner Brackets -->
+  <path d="M116 142 V116 H142" fill="none" stroke="#22d3ee" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M336 142 V116 H310" fill="none" stroke="#22d3ee" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M116 358 V384 H142" fill="none" stroke="#22d3ee" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M336 358 V384 H310" fill="none" stroke="#22d3ee" stroke-width="3.5" stroke-linecap="round" />
+
+  <!-- Abstract Geometric Face Mesh -->
+  <circle cx="226" cy="212" r="52" fill="none" stroke="#3b82f6" stroke-opacity="0.55" stroke-width="1.8" stroke-dasharray="6 4" />
+  <ellipse cx="226" cy="216" rx="38" ry="48" fill="none" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="2" />
+  <path d="M158 340 C166 294 286 294 294 340" fill="none" stroke="#3b82f6" stroke-opacity="0.65" stroke-width="2.2" stroke-linecap="round" />
+
+  <!-- Landmark Nodes -->
+  <circle cx="208" cy="204" r="3.5" fill="#22d3ee" />
+  <circle cx="244" cy="204" r="3.5" fill="#22d3ee" />
+  <circle cx="226" cy="222" r="3.5" fill="#3b82f6" />
+  <circle cx="212" cy="242" r="3" fill="#22d3ee" />
+  <circle cx="240" cy="242" r="3" fill="#22d3ee" />
+  <path d="M208 204 L244 204 L226 222 Z M212 242 L226 222 L240 242 Z" fill="none" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.2" />
+
+  <!-- Scan Line -->
+  <line x1="122" y1="228" x2="330" y2="228" stroke="#22d3ee" stroke-width="2" stroke-opacity="0.85" />
+
+  <!-- Right Panel: Attendance Telemetry -->
+  <rect x="412" y="76" width="312" height="104" rx="14" fill="#10192d" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1.2" />
+  <circle cx="448" cy="128" r="18" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-width="1.8" />
+  <path d="M441 128 L446 133 L456 122" fill="none" stroke="#10b981" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="484" y="106" width="150" height="12" rx="6" fill="#e2e8f0" fill-opacity="0.85" />
+  <rect x="484" y="130" width="204" height="9" rx="4.5" fill="#22d3ee" fill-opacity="0.45" />
+  <rect x="484" y="148" width="128" height="8" rx="4" fill="#64748b" fill-opacity="0.55" />
+
+  <!-- Metrics Card -->
+  <rect x="412" y="198" width="148" height="104" rx="14" fill="#10192d" stroke="#94a3b8" stroke-opacity="0.2" stroke-width="1.2" />
+  <text x="432" y="232" fill="#94a3b8" font-family="monospace" font-size="13">TIME SAVED</text>
+  <text x="432" y="274" fill="#22d3ee" font-family="sans-serif" font-weight="700" font-size="34">-30%</text>
+
+  <rect x="576" y="198" width="148" height="104" rx="14" fill="#10192d" stroke="#94a3b8" stroke-opacity="0.2" stroke-width="1.2" />
+  <text x="596" y="232" fill="#94a3b8" font-family="monospace" font-size="13">ACCURACY</text>
+  <text x="596" y="274" fill="#3b82f6" font-family="sans-serif" font-weight="700" font-size="34">+15%</text>
+
+  <!-- Attendance Log Bars -->
+  <rect x="412" y="320" width="312" height="104" rx="14" fill="#10192d" stroke="#94a3b8" stroke-opacity="0.2" stroke-width="1.2" />
+  <rect x="434" y="344" width="268" height="10" rx="5" fill="#0b1221" />
+  <rect x="434" y="344" width="224" height="10" rx="5" fill="url(#bar)" />
+  <rect x="434" y="368" width="268" height="10" rx="5" fill="#0b1221" />
+  <rect x="434" y="368" width="192" height="10" rx="5" fill="url(#bar)" fill-opacity="0.85" />
+  <rect x="434" y="392" width="268" height="10" rx="5" fill="#0b1221" />
+  <rect x="434" y="392" width="246" height="10" rx="5" fill="#10b981" fill-opacity="0.85" />
+</svg>

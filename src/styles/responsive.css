@@ -1,0 +1,150 @@
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS — DESKTOP, LAPTOP, TABLET, ANDROID & IPHONE
+   ========================================================================== */
+
+@media (max-width: 1080px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .section {
+    padding: 72px 0;
+  }
+
+  .hero-section {
+    padding: 48px 0 68px;
+    min-height: auto;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hero-photo-wrap {
+    order: -1;
+  }
+
+  .hero-photo-box {
+    max-width: 270px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .about-photo-card {
+    max-width: 420px;
+  }
+
+  .skills-grid,
+  .cert-grid,
+  .resume-panel,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  .section {
+    padding: 58px 0;
+  }
+
+  .section-header {
+    margin-bottom: 34px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-stats-grid,
+  .form-row-two,
+  .cert-meta-grid,
+  .project-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .timeline {
+    padding-left: 26px;
+  }
+
+  .timeline::before {
+    left: 7px;
+  }
+
+  .timeline-marker {
+    left: -26px;
+    width: 18px;
+    height: 18px;
+  }
+
+  .timeline-marker-dot {
+    width: 6px;
+    height: 6px;
+  }
+
+  .timeline-card {
+    padding: 20px 18px;
+  }
+
+  .resume-panel,
+  .contact-form-card {
+    padding: 20px 18px;
+  }
+
+  .skill-category-card,
+  .cert-card {
+    padding: 20px 18px;
+  }
+
+  .back-to-top-fab {
+    right: 16px;
+    bottom: 16px;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero-title {
+    font-size: 1.85rem;
+  }
+
+  .skill-items-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cert-tabs {
+    width: 100%;
+  }
+
+  .cert-tab-btn {
+    flex: 1;
+    justify-content: center;
+    padding: 9px 10px;
+    font-size: 0.82rem;
+  }
+}
